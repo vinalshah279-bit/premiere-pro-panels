@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Media Organizer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="panel">
+        <header>
+            <h1>Media Organizer</h1>
+            <p class="subtitle">Sorts project panel items into Video / Audio / Images / Graphics, nested by file type.</p>
+        </header>
+
+        <section class="actions">
+            <button id="organizeBtn" class="primary">Organize Project</button>
+            <button id="unbinBtn" class="secondary">Unbin (move everything back to root)</button>
+            <div id="status" class="status"></div>
+        </section>
+
+        <section class="results" id="resultsSection" style="display:none;">
+            <h2>Last run</h2>
+            <div id="resultsBody"></div>
+        </section>
+
+        <section class="config">
+            <div class="config-header">
+                <h2>Category config</h2>
+                <button id="toggleConfigBtn" class="link">Edit</button>
+            </div>
+            <p class="hint">Add or rename categories and extensions. "nested": true creates a sub-bin per extension (e.g. Audio &gt; WAV).</p>
+            <textarea id="configEditor" spellcheck="false" style="display:none;"></textarea>
+            <div class="config-actions" id="configActions" style="display:none;">
+                <button id="saveConfigBtn" class="primary small">Save</button>
+                <button id="resetConfigBtn" class="secondary small">Reset to default</button>
+                <span id="configStatus" class="status"></span>
+            </div>
+        </section>
+
+        <footer>
+            <span>Re-running is safe — only items sitting loose at the project root get sorted.</span>
+        </footer>
+    </div>
+
+    <script src="js/CSInterface.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

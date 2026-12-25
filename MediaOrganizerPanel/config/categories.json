@@ -1,0 +1,32 @@
+{
+  "Video": {
+    "extensions": ["mp4", "mov", "mxf", "avi", "mkv", "m4v", "wmv", "prores"],
+    "nested": true
+  },
+  "Audio": {
+    "extensions": ["wav", "mp3", "aac", "m4a", "aif", "aiff", "flac"],
+    "nested": true
+  },
+  "Images": {
+    "extensions": ["jpg", "jpeg", "png", "tif", "tiff", "gif", "bmp", "webp"],
+    "nested": true
+  },
+  "Graphics": {
+    "extensions": ["psd", "ai", "eps", "svg"],
+    "nested": true
+  },
+  "Generated": {
+    "nested": true,
+    "matchNames": [
+      "Color Matte",
+      "Black Video",
+      "Bars and Tone",
+      "Universal Counting Leader",
+      "Transparent Video",
+      "Adjustment Layer"
+    ]
+  },
+  "Offline": {},
+  "Sequences": {},
+  "Unknown": {}
+}
